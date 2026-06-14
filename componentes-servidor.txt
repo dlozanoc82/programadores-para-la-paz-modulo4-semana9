@@ -1,0 +1,18 @@
+Componentes del servidor:
+
+Sistema operativo:
+Es el software encargado de administrar los recursos del equipo donde se ejecuta el servidor. Permite que los programas funcionen y controla elementos como memoria, archivos y procesos.
+
+Node.js:
+Es el entorno de ejecución que permite ejecutar código JavaScript fuera del navegador.
+Se encarga de ejecutar la aplicación del servidor y manejar las solicitudes realizadas por los usuarios.
+
+Aplicación server.js:
+Es el archivo principal que contiene la configuración del servidor utilizando Express.
+Define las rutas disponibles, las respuestas de la API y la lógica que ejecuta el servicio.
+
+Puerto:
+Es el punto de comunicación donde el servidor recibe solicitudes de los clientes.En este caso, la aplicación utiliza el puerto 3000 para permitir el acceso al servidor.
+
+Logs:
+Son registros que muestran información sobre la ejecución del servidor. Permiten identificar mensajes, errores o eventos importantes para revisar el funcionamiento de la aplicación.
